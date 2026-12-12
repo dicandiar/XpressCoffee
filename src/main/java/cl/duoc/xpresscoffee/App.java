@@ -10,5 +10,5 @@ public class App extends Application {
         stage.setTitle("XpressCoffee | Inventario");
         stage.setScene(scene);
         stage.show();
-    }
+    }//prueba de subida
 }
